@@ -22,6 +22,8 @@ These characters are merely ideas.
 
 [[General Pegageus]]
 
+[[George Washingnome]]
+
 [[Lord Howedra]]
 
 [[Lord Unicornwallis]]
