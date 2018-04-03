@@ -32,6 +32,8 @@ These characters are merely ideas.
 
 [[Paul Reverewolf]]
 
+[[Samuelf Adams]]]
+
 [[Sir Henry Clintoncheires]]
 
 [[Thomas Jeffersiren]]
